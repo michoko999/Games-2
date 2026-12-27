@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="favicon.png" />
   <link href="new.css" rel="stylesheet" type="text/css" />
   <link href="snackbar.css" rel="stylesheet" type="text/css" />
-  <script src="https://kit.fontawesome.com/8df7d40c3b.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
   <style> 
   :root {
     --user-color: aqua;
@@ -200,9 +200,10 @@
   <script src="tippy.js"></script>
   <script src="snackbar.js"></script>
   <script src="updown.js"></script>
-<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-app.js"></script>
-<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-database.js"></script>
-<script src="https://yexex.github.io/js-addons/addons.js"></script>
+<script src="vendor/firebase-app-8.2.1.js"></script>
+<script src="vendor/firebase-database-8.2.1.js"></script>
+<script>firebase.database.INTERNAL.forceWebSockets();</script>
+<script src="vendor/elem-local.js"></script>
 <script src="chat.js"></script>
 </body>
 
