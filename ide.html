@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" href="favicon.png" />
   <link href="new.css" rel="stylesheet" type="text/css" />
   <link href="snackbar.css" rel="stylesheet" type="text/css" />
-  <script src="https://kit.fontawesome.com/8df7d40c3b.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
   <link rel="stylesheet" href="this.css">
 </head>
 
@@ -89,7 +89,7 @@ onkeydown="check_tab(this, event);"></textarea>
   <script src="snackbar.js"></script>
   <script src="updown.js"></script>
   <script src="this.js"></script>
-  <script src="https://yexex.github.io/js-addons/addons.js"></script>
+  <script src="vendor/elem-local.js"></script>
   <script>
     if(document.referrer.endsWith('d7y27b12c778cb372k2lga0p47h.html')) 
       setTimeout(() => {
@@ -133,7 +133,7 @@ onkeydown="check_tab(this, event);"></textarea>
            </head>
            <body>
              ${localStorage.includes('cdhtml') ? localStorage.getItem('cdhtml') : ''} 
-             <script src="https://yexex.github.io/js-addons/addons.js">\x3C/script> 
+             <script src="vendor/elem-local.js">\x3C/script> 
              <script> 
                ${elem("#editing-js").val()}
              \x3C/script>
